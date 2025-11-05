@@ -1,0 +1,5 @@
+
+
+npm i init
+npm i express
+npm i mongoose dotenv cors
